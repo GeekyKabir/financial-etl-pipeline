@@ -134,4 +134,4 @@ etl-pipeline/
 
 **Mohammad Kabir Sheikh**
 Data Engineering | Python | SQL | Pandas | Cloud
-[LinkedIn](https://www.linkedin.com/in/mohammadkabir-sheikh/)
+[LinkedIn](https://www.linkedin.com/in/mohammad-kabir-sheikh/)
